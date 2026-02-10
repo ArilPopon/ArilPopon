@@ -9,10 +9,6 @@ I am a second-year computer science student with a strong interest in website de
 
 Feel free to connect with me @ArilPopon for all things tech or just to say hello! Let's shape the future of tech together. 🌟
 
-Joined Github **{{ ACCOUNT_AGE }}** years ago.
-
-Since then I pushed **{{ COMMITS }}**+ commits, opened **{{ ISSUES }}**+ issues, submitted **{{ PULL_REQUESTS }}**+ pull requests, created **{{ GISTS }}**+ gists and contributed to **{{ REPOSITORIES_CONTRIBUTED_TO }}**+ public repositories.
-
 <hr>
 <h3 align="left">✨ Random Dev Quote::</h3>
 <p align="center">
